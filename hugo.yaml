@@ -1,0 +1,8 @@
+baseURL: https://crateland.ir/
+title: کریت لند - CrateLand
+theme: hextra
+
+enableRobotsTXT: true
+# Parse Git commit
+enableGitInfo: true
+# enableEmoji: false
